@@ -10,26 +10,30 @@
 <body>
 
     <main class="todo-container">
+
         <h1>My ToDo</h1>
 
         <p class="counter">
-            Completed: <span id="count">0</span>
+            <span id="count">0</span> completed
         </p>
 
-        <div class="input-container">
+        <form id="form">
             <input
                 type="text"
                 id="input"
-                placeholder="Write a todo..."
+                autocomplete="off"
             >
-            <button id="button">OK</button>
-        </div>
+
+            <button type="submit" id="button">OK</button>
+        </form>
 
         <p id="message"></p>
 
         <ul id="list"></ul>
+
     </main>
 
     <script src="script.js"></script>
+
 </body>
 </html>
